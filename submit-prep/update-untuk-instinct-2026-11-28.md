@@ -1,5 +1,9 @@
 # UPDATE BASE EXIT RADAR — untuk Instinct (28 Nov 2026, ~14:00 WITA)
 
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026
+> 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah
+> adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
+
 Diverifikasi chief dari disk hari ini (manifest + `verify_daily_runs.py` +
 re-run `gate.py`). Angka di bawah bukan dari ingatan. Lanjutan dari brief
 review 27 Nov 21:20 (`submit-prep/review-brief-2026-11-28.md`).

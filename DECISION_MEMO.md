@@ -381,7 +381,7 @@ terbukti**.
 | Sensus venue/pool tambahan | 2–3 jam | Cek DEX lain di Base untuk NVDAc/AAPLc. |
 | Kalibrasi threshold (historis) | Di luar jendela | Butuh seri historis + definisi outcome; tidak bisa selesai sebelum 28 Nov secara kredibel. Threshold tetap eksperimen. |
 | Desain hash registry Base Sepolia (§8) | Sudah ada di `DESIGN.md` §8 | Spesifikasi saja; deploy menunggu gate + ACC. |
-| QA + submission (bila lanjut) | 1–3 Des QA, 4 Des submit (buffer) | Hanya sesudah gate + ACC eksplisit. Deadline resmi 5 Des 23:59 UTC = 6 Des 07:59 WITA. |
+| QA + submission (bila lanjut) | 1–3 Des QA, 4 Des submit (buffer) | Hanya sesudah gate + ACC eksplisit. Deadline resmi 12 Des 23:59 UTC = 13 Des 07:59 WITA. |
 
 ## Pilihan: GO terbatas atau STOP
 

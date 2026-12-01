@@ -5,6 +5,10 @@
 > `~/workspace/research_notes/bug-bounty-platforms-check-20261116-1335/notes/base-tracks-live.md`).
 > Belum ada keputusan "gas" — dokumen ini bahan keputusannya, bukan
 > perintah mulai kerja.
+>
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026
+> 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah
+> adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
 
 ## 1. Fakta yang mengikat
 
