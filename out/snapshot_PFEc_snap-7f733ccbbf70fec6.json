@@ -1,0 +1,245 @@
+{
+  "alert": null,
+  "assessment": {
+    "confidence_basis": "pools=2 venues=1 fresh_pools=0 nav_age=unknown session=unknown exit_quote=missing proxy=absent",
+    "coverage_recomputed": {
+      "canonical_venues": [
+        "aerodrome"
+      ],
+      "fallback_pool_count": 0,
+      "has_factory_data": true,
+      "protocol_version_counts": {
+        "not_applicable": 2,
+        "v3": 0,
+        "v4": 0
+      },
+      "recomputed_pool_count": 2,
+      "recomputed_venue_count": 1,
+      "stored_pool_count": 2,
+      "stored_venue_count": 1,
+      "thin_pool_count": 2,
+      "thin_pool_liquidity_usd": 49.39,
+      "v4_pool_count": 0,
+      "verified_venue_count": 1,
+      "verified_venues": [
+        "aerodrome"
+      ]
+    },
+    "freshness": {
+      "eval_at": "2026-11-30T16:13:08Z",
+      "eval_context": "live",
+      "nav": {
+        "status": "timestamp_unknown"
+      },
+      "pool": {
+        "fresh_count": 0,
+        "max_age_min": 60,
+        "price_timestamp_unknown": true,
+        "stale_count": 0,
+        "thin_excluded_from_median_count": 2,
+        "unknown_timestamp_count": 0
+      },
+      "quote": {
+        "reason_codes": [
+          "exit_quote_missing"
+        ],
+        "status": "missing"
+      }
+    },
+    "layer_a": {
+      "median_price_usd": null,
+      "nav_gap_pct_labeled": null,
+      "note": "only_0_fresh_independent_pool(s)_0_fresh_venue(s)_below_min_2_pools_2_venues_no_deviation_computed",
+      "per_venue_deviation_pct": {},
+      "thin_pool_excluded_from_median": 2
+    },
+    "layer_b": {
+      "exit_quote": null,
+      "note": "no_sell_quote_available",
+      "quote_validation": {
+        "details": {
+          "note": "no_exit_quote_present"
+        },
+        "reason_codes": [
+          "exit_quote_missing"
+        ],
+        "status": "missing"
+      },
+      "status": "indicative_only/exit_quality_unverified"
+    },
+    "layer_c": {
+      "note": "underlying_proxy_not_found_in_hyperliquid_response",
+      "proxy": null
+    },
+    "reason_codes": [
+      "insufficient_verified_venue_coverage",
+      "dex_price_timestamp_unknown",
+      "insufficient_cross_venue_coverage",
+      "exit_quote_missing",
+      "no_exit_quote_adapter",
+      "proxy_missing",
+      "reference_invalid",
+      "nav_timestamp_unknown"
+    ],
+    "snapshot_identity": {
+      "matches": true,
+      "recomputed_id": "snap-7f733ccbbf70fec6",
+      "stored_id": "snap-7f733ccbbf70fec6"
+    },
+    "status": "unknown"
+  },
+  "asset": {
+    "chain": "base",
+    "decimals": 8,
+    "symbol": "PFEc",
+    "token_address": "0xB20000000000000000000018FE7eC7d6DfeeB528"
+  },
+  "config_hash": "2a0c7e14e1f5435a",
+  "coverage": {
+    "fallback_pool_count": 0,
+    "independent_pool_count": 2,
+    "independent_venue_count": 1,
+    "missing_fields": [
+      "nav_price",
+      "nav_price_updated_at",
+      "underlying_proxy:unknown"
+    ],
+    "protocol_version_counts": {
+      "not_applicable": 2,
+      "v3": 0,
+      "v4": 0
+    },
+    "rejected_observations": [
+      {
+        "field": "nav_price",
+        "reason": "nonpositive_or_missing"
+      }
+    ],
+    "thin_pool_count": 2,
+    "thin_pool_liquidity_usd": 49.39,
+    "v4_onchain_verified_count": 0,
+    "v4_pool_count": 0,
+    "verified_pool_count": 2,
+    "verified_venue_count": 1
+  },
+  "decision": "ABSTAIN",
+  "decision_reasons": [
+    "insufficient_cross_venue_coverage",
+    "reference_invalid"
+  ],
+  "exit_quote": null,
+  "explanation": "Decision ABSTAIN under base-proto-policy v0.3.3 for PFEc (chain base, contract 0xB20000000000000000000018FE7eC7d6DfeeB528). Reason codes: insufficient_cross_venue_coverage, reference_invalid. Reference NAV: unknown (not confirmed). DEX median: not computed (only_0_fresh_independent_pool(s)_0_fresh_venue(s)_below_min_2_pools_2_venues_no_deviation_computed). Exit evidence: indicative_only/exit_quality_unverified (sell quote from Aero Metaquoter V3, read-only eth_call; liquidity/TVL is not used as exit evidence). Oracle registry: multiplier 1.0, paused False (read-only getOracleParams; paused = oracle feed frozen, not a transfer pause). Underlying proxy: unknown (not found). Paper record: all simulated cash (cash_weight 1.0), no buy proposed. Holding cash is a valid outcome.",
+  "fetched_at": "2026-11-30T16:13:08Z",
+  "market_session": {
+    "basis": "nyse_calendar_2026-11-30_regular_session",
+    "calendar": "regular_session",
+    "evaluated_at": "2026-11-30T16:13:08Z",
+    "status": "open",
+    "strata": "active"
+  },
+  "methodology_version": "base-proto-method v0.3.3",
+  "multiplier": {
+    "observed_at": null,
+    "source": "https://api.coinbase.com/v1/tokenized-stocks",
+    "value": 1.0
+  },
+  "oracle": {
+    "fetched_at": "2026-11-30T16:12:56Z",
+    "multiplier": 1.0,
+    "paused": false,
+    "source": "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD"
+  },
+  "policy_version": "base-proto-policy v0.3.3",
+  "pools": [
+    {
+      "cross_check": {
+        "fetched_at": "2026-11-30T16:13:08Z",
+        "note": "same_pool_not_independent_venue",
+        "price_usd": 57.4117681096174,
+        "reserve_usd": 44.466,
+        "source": "https://api.geckoterminal.com/api/v2/networks/base/pools/0xF6465B4d498577fF0A38b7915e4963bfEC649fa2"
+      },
+      "dex": "aero",
+      "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+      "factory_verified": true,
+      "fetched_at": "2026-11-30T16:13:08Z",
+      "identifier_kind": "address_42",
+      "indicative_price_usd": 59.69,
+      "liquidity_usd": 47.34,
+      "pool_address": "0xF6465B4d498577fF0A38b7915e4963bfEC649fa2",
+      "pool_id": null,
+      "pool_identity": {
+        "chain": "base",
+        "identifier_kind": "address_42",
+        "pool_address": "0xf6465b4d498577ff0a38b7915e4963bfec649fa2",
+        "pool_id": null,
+        "pool_manager": null,
+        "protocol": null
+      },
+      "pool_key": "base:pool:0xf6465b4d498577ff0a38b7915e4963bfec649fa2",
+      "pool_verified_onchain": false,
+      "protocol_family": "aerodrome",
+      "protocol_version": "not_applicable",
+      "quote_asset": "USDC",
+      "quote_token_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "source": "https://api.dexscreener.com/latest/dex/tokens/0xB20000000000000000000018FE7eC7d6DfeeB528",
+      "source_updated_at": "unknown",
+      "thin_pool": true,
+      "venue": "aerodrome",
+      "venue_label_source": "factory",
+      "venue_verified": true
+    },
+    {
+      "dex": "aerodrome",
+      "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+      "factory_verified": true,
+      "fetched_at": "2026-11-30T16:13:08Z",
+      "identifier_kind": "address_42",
+      "indicative_price_usd": 59.7,
+      "liquidity_usd": 2.05,
+      "pool_address": "0xfB010D54338fa37b16247Bc9Ca2E591e19e6af06",
+      "pool_id": null,
+      "pool_identity": {
+        "chain": "base",
+        "identifier_kind": "address_42",
+        "pool_address": "0xfb010d54338fa37b16247bc9ca2e591e19e6af06",
+        "pool_id": null,
+        "pool_manager": null,
+        "protocol": null
+      },
+      "pool_key": "base:pool:0xfb010d54338fa37b16247bc9ca2e591e19e6af06",
+      "pool_verified_onchain": false,
+      "protocol_family": "aerodrome",
+      "protocol_version": "not_applicable",
+      "quote_asset": "USDC",
+      "quote_token_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "source": "https://api.dexscreener.com/latest/dex/tokens/0xB20000000000000000000018FE7eC7d6DfeeB528",
+      "source_updated_at": "unknown",
+      "thin_pool": true,
+      "venue": "aerodrome",
+      "venue_label_source": "factory",
+      "venue_verified": true
+    }
+  ],
+  "proposal": {
+    "cash_weight": 1.0,
+    "expiry_days": 7,
+    "horizon_days": 7,
+    "reason": "holding_all_simulated_cash_abstain",
+    "simulation_notional": 10000.0,
+    "weights": {}
+  },
+  "reference": {
+    "age_seconds": null,
+    "nav_price": null,
+    "nav_price_updated_at": null,
+    "registry_pause_status": "active",
+    "session_status": "unknown",
+    "session_status_basis": "not_determined",
+    "source": "https://api.coinbase.com/v1/tokenized-stocks"
+  },
+  "schema_version": "base-proto-schema v0.3.3",
+  "snapshot_id": "snap-7f733ccbbf70fec6",
+  "underlying_proxy": null,
+  "universe_version": "2026-11-24-census-v1"
+}

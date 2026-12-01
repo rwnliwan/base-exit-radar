@@ -1,0 +1,459 @@
+{
+  "alert": null,
+  "assessment": {
+    "confidence_basis": "pools=3 venues=2 fresh_pools=3 nav_age=0.6h session=active exit_quote=simulated_verified proxy=present",
+    "coverage_recomputed": {
+      "canonical_venues": [
+        "aerodrome",
+        "uniswap"
+      ],
+      "fallback_pool_count": 0,
+      "has_factory_data": true,
+      "protocol_version_counts": {
+        "not_applicable": 2,
+        "v3": 1,
+        "v4": 0
+      },
+      "recomputed_pool_count": 3,
+      "recomputed_venue_count": 2,
+      "stored_pool_count": 3,
+      "stored_venue_count": 2,
+      "thin_pool_count": 0,
+      "thin_pool_liquidity_usd": 0,
+      "v4_pool_count": 0,
+      "verified_venue_count": 2,
+      "verified_venues": [
+        "aerodrome",
+        "uniswap"
+      ]
+    },
+    "freshness": {
+      "eval_at": "2026-11-30T15:36:09Z",
+      "eval_context": "live",
+      "nav": {
+        "age_seconds": 2214,
+        "market_session": "open",
+        "status": "ok"
+      },
+      "pool": {
+        "fresh_count": 3,
+        "max_age_min": 60,
+        "price_timestamp_unknown": true,
+        "stale_count": 0,
+        "thin_excluded_from_median_count": 0,
+        "unknown_timestamp_count": 0
+      },
+      "quote": {
+        "reason_codes": [],
+        "status": "simulated_verified"
+      }
+    },
+    "layer_a": {
+      "median_price_usd": 355.98,
+      "nav_gap_pct_labeled": {
+        "label": "dex_median_vs_last_published_nav",
+        "nav_age_seconds": 2214,
+        "note": "labeled_description_only_cause_and_exploitability_unproven",
+        "session_status": "active",
+        "value_pct": -0.257
+      },
+      "note": "",
+      "per_venue_deviation_pct": {
+        "base:pool:0x97f35d1e92795327614be000cd18cba1be2c1931": 0.177,
+        "base:pool:0xa3b1e3f9747065e2073722ff4c9027d3ea4994f0": 0.0,
+        "base:pool:0xf5fcb9cdafce67d50afef298f88e709d2b946ba6": -0.0815
+      },
+      "thin_pool_excluded_from_median": 0
+    },
+    "layer_b": {
+      "exit_quote": {
+        "amount_in": 29.52008771,
+        "amount_in_wei": 2952008771,
+        "amount_out_estimate": 10486.944009,
+        "block_hash": "0xd5cff8c2a37ad72d79e382e06a698585c571d8d99b35f6e6bb9d4a661328bf8a",
+        "block_number": 64312594,
+        "chain": "base",
+        "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+        "kind": "onchain_simulation",
+        "max_age_sec": 300,
+        "notional_usd": 10499.9999975699,
+        "observed_at": "2026-11-30T15:36:07Z",
+        "partial_fill_probe": {
+          "capped": false,
+          "error": null,
+          "probe_amount_in_wei": 5904017542,
+          "probe_amount_out_usd": 20949.407374,
+          "probe_ok": true,
+          "ratio": 1.9976656074468413
+        },
+        "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+        "side": "SELL",
+        "source": "aero-metaquoter-v3",
+        "sqrt_price_x96_after": 42049186026740065479159881736,
+        "ticks_crossed": 2,
+        "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "token1": "0xb200000000000000000000c2e324d24d7eecd1fb",
+        "token_in": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+        "token_out": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "venue": "aerodrome"
+      },
+      "note": "onchain_simulation_validated_not_an_execution_commitment",
+      "quote_validation": {
+        "details": {
+          "block_hash": "0xd5cff8c2a37ad72d79e382e06a698585c571d8d99b35f6e6bb9d4a661328bf8a",
+          "block_number": 64312594,
+          "computed_notional_usd": 10508.5608230058,
+          "evidence_class": "onchain_simulation",
+          "implied_price_usd": 355.2477252785236,
+          "kind": "onchain_simulation",
+          "max_age_claimed_sec": 300,
+          "max_age_sec": 300.0,
+          "median_price_usd": 355.98,
+          "note": "onchain_simulation_not_an_execution_commitment",
+          "notional_usd": 10499.9999975699,
+          "observed_at": "2026-11-30T15:36:07Z",
+          "venue": "aerodrome"
+        },
+        "reason_codes": [],
+        "status": "simulated_verified"
+      },
+      "status": "simulated_exit_quote_verified"
+    },
+    "layer_c": {
+      "note": "proxy_displayed_separately_does_not_trigger_token_exit_alert",
+      "proxy": {
+        "dex": "xyz",
+        "funding_raw": -2.987e-06,
+        "funding_unit": "fraction/1h",
+        "instrument": "xyz:AAPL",
+        "label": "UNDERLYING EQUITY PERP PROXY",
+        "oi_change_24h": null,
+        "oi_unit": "base_asset_units",
+        "open_interest_raw": 388504.3500000001
+      }
+    },
+    "reason_codes": [
+      "dex_price_timestamp_unknown"
+    ],
+    "snapshot_identity": {
+      "matches": true,
+      "recomputed_id": "snap-abd6ecfe599035c0",
+      "stored_id": "snap-abd6ecfe599035c0"
+    },
+    "status": "degraded"
+  },
+  "asset": {
+    "chain": "base",
+    "decimals": 8,
+    "symbol": "AAPLc",
+    "token_address": "0xb200000000000000000000C2e324d24d7eEcd1fb"
+  },
+  "config_hash": "2a0c7e14e1f5435a",
+  "coverage": {
+    "fallback_pool_count": 0,
+    "independent_pool_count": 3,
+    "independent_venue_count": 2,
+    "missing_fields": [],
+    "protocol_version_counts": {
+      "not_applicable": 2,
+      "v3": 1,
+      "v4": 0
+    },
+    "rejected_observations": [
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0xb0b0dd5480874688f210b934c1a5d3f10c2402bfe0c511a293cb77f392113848",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0xe48e5351265960ea686a5c6d23fea9897feb4a976206d2390c135d9ceeeabcbb",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:pool:0xbc9050d78d2d8d88f7536af49d4007aef469d7b4",
+        "reason": "quote_token_not_usdc_address"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0xc6f2cc6c3d21f9497291b5c6b8a04ab4558958dcbce13da21e11e80e55e261f9",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x4af3b7a1bf6a288aa903b8d294bdd4e649093e5ecac94a95cd7f1865ae4a53da",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x6f3741139e087324fb023a1d5a1e038a343de15edba4409d6bf9c4b54db443ed",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x383e9df6cba05083605374e9cb414e49af22b6da5344c2ee3b0553621c27bb3f",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x5600b2a8a21e22b9a74ac0d535289740d8d7b51962141d8e123a88b93dbad822",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0xc2c2ed70b75192076b640094a2c5a1b88c020d9c61d98a608e281019e4fd5c9c",
+        "reason": "v4_onchain_unverified",
+        "verification_error": "http_400"
+      },
+      {
+        "pool": "base:pool:0xb75c6aea6560eb5a649284eea5cff67f12639bb5",
+        "reason": "quote_token_not_usdc_address"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x851f65bcdf6485f15047d4dea1cf8cb60ad1a815bbed7d2e8373a32b954045e4",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x622b79f93159ebeb3f530b478979767d6e301331ff31fdb23a20586f2bf42480",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x4a5fc0d81ade0fcc8d04ae2154d492a86b70bb2dddb0bf27131621fcf1034e4e",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x85919091d8aeef02a3085ca6d71625d583ca30e8f89304cbb8268f8af80b7e95",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x031551c83d7827e3c919ae1202e68397b4702327ff1e7cd7e88075ea68ec873e",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x5abe82a8109ae64fe622feb4f5be311ec77574f833a598ab1aaf238ece059042",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x75e4a239077a67587db08e1b68404593cff4581cf4003fa29746b0bf0160a7e0",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:pool:0x836fc4346c0915755538aad018d09f3c1040cad5",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x0f5aa55e242d24760cf2bbc275391becc58e426c5f406a55a26eafa5559130f2",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0x37d8e003d7dbcec5875a720b14bb71ab04c21f36c8a802562c5e684ffa0f11b8",
+        "reason": "base_token_mismatch"
+      },
+      {
+        "pool": "base:poolmanager:0x498581ff718922c3f8e6a244956af099b2652b2b:0xe1870c1d732c64b0ab4f3bbc5301d02c6e4b2f09c09f4f3036f25bdf4b67db38",
+        "reason": "base_token_mismatch"
+      }
+    ],
+    "thin_pool_count": 0,
+    "thin_pool_liquidity_usd": 0,
+    "v4_onchain_verified_count": 0,
+    "v4_pool_count": 0,
+    "verified_pool_count": 3,
+    "verified_venue_count": 2
+  },
+  "decision": "WATCH",
+  "decision_reasons": [
+    "paper_proposals_disabled"
+  ],
+  "exit_quote": {
+    "amount_in": 29.52008771,
+    "amount_in_wei": 2952008771,
+    "amount_out_estimate": 10486.944009,
+    "block_hash": "0xd5cff8c2a37ad72d79e382e06a698585c571d8d99b35f6e6bb9d4a661328bf8a",
+    "block_number": 64312594,
+    "chain": "base",
+    "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+    "kind": "onchain_simulation",
+    "max_age_sec": 300,
+    "notional_usd": 10499.9999975699,
+    "observed_at": "2026-11-30T15:36:07Z",
+    "partial_fill_probe": {
+      "capped": false,
+      "error": null,
+      "probe_amount_in_wei": 5904017542,
+      "probe_amount_out_usd": 20949.407374,
+      "probe_ok": true,
+      "ratio": 1.9976656074468413
+    },
+    "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+    "side": "SELL",
+    "source": "aero-metaquoter-v3",
+    "sqrt_price_x96_after": 42049186026740065479159881736,
+    "ticks_crossed": 2,
+    "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "token1": "0xb200000000000000000000c2e324d24d7eecd1fb",
+    "token_in": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+    "token_out": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "venue": "aerodrome"
+  },
+  "explanation": "Decision WATCH under base-proto-policy v0.3.3 for AAPLc (chain base, contract 0xb200000000000000000000C2e324d24d7eEcd1fb). Reason codes: paper_proposals_disabled. Reference NAV (already multiplier-adjusted, NOT multiplied again): 356.89724824, updated 2026-11-30T14:59:15Z, age 2214 seconds, session active. DEX median (independent pools=3, venues=2): 355.98 USD. Labeled description: DEX median is -0.257% vs last published NAV (age 2214 seconds, session active). Cause and exploitability unproven; not labeled a discount, mispricing, or arbitrage. Exit evidence: simulated_exit_quote_verified (sell quote from Aero Metaquoter V3, read-only eth_call; liquidity/TVL is not used as exit evidence). Oracle registry: multiplier 1.0005003893019802, paused False (read-only getOracleParams; paused = oracle feed frozen, not a transfer pause). Underlying context (UNDERLYING EQUITY PERP PROXY, separate): xyz:AAPL funding -2.987e-06 fraction/1h, OI raw 388504.3500000001 base_asset_units. Proxy does not trigger a token-exit alert. Paper record: all simulated cash (cash_weight 1.0), no buy proposed. Holding cash is a valid outcome.",
+  "fetched_at": "2026-11-30T15:36:09Z",
+  "market_session": {
+    "basis": "nyse_calendar_2026-11-30_regular_session",
+    "calendar": "regular_session",
+    "evaluated_at": "2026-11-30T15:36:09Z",
+    "status": "open",
+    "strata": "active"
+  },
+  "methodology_version": "base-proto-method v0.3.3",
+  "multiplier": {
+    "observed_at": "2026-11-30T14:59:15Z",
+    "source": "https://api.coinbase.com/v1/tokenized-stocks",
+    "value": 1.0005003893019802
+  },
+  "oracle": {
+    "fetched_at": "2026-11-30T15:34:54Z",
+    "multiplier": 1.0005003893019802,
+    "paused": false,
+    "source": "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD"
+  },
+  "policy_version": "base-proto-policy v0.3.3",
+  "pools": [
+    {
+      "cross_check": {
+        "fetched_at": "2026-11-30T15:36:09Z",
+        "note": "same_pool_not_independent_venue",
+        "price_usd": 354.520525177726,
+        "reserve_usd": 341950.1572,
+        "source": "https://api.geckoterminal.com/api/v2/networks/base/pools/0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6"
+      },
+      "dex": "aero",
+      "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+      "factory_verified": true,
+      "fetched_at": "2026-11-30T15:36:09Z",
+      "identifier_kind": "address_42",
+      "indicative_price_usd": 355.69,
+      "liquidity_usd": 343353.5,
+      "pool_address": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+      "pool_id": null,
+      "pool_identity": {
+        "chain": "base",
+        "identifier_kind": "address_42",
+        "pool_address": "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+        "pool_id": null,
+        "pool_manager": null,
+        "protocol": null
+      },
+      "pool_key": "base:pool:0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+      "pool_verified_onchain": false,
+      "protocol_family": "aerodrome",
+      "protocol_version": "not_applicable",
+      "quote_asset": "USDC",
+      "quote_token_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "source": "https://api.dexscreener.com/latest/dex/tokens/0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "source_updated_at": "unknown",
+      "thin_pool": false,
+      "venue": "aerodrome",
+      "venue_label_source": "factory",
+      "venue_verified": true
+    },
+    {
+      "dex": "aerodrome",
+      "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+      "factory_verified": true,
+      "fetched_at": "2026-11-30T15:36:09Z",
+      "identifier_kind": "address_42",
+      "indicative_price_usd": 355.98,
+      "liquidity_usd": 56157.69,
+      "pool_address": "0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0",
+      "pool_id": null,
+      "pool_identity": {
+        "chain": "base",
+        "identifier_kind": "address_42",
+        "pool_address": "0xa3b1e3f9747065e2073722ff4c9027d3ea4994f0",
+        "pool_id": null,
+        "pool_manager": null,
+        "protocol": null
+      },
+      "pool_key": "base:pool:0xa3b1e3f9747065e2073722ff4c9027d3ea4994f0",
+      "pool_verified_onchain": false,
+      "protocol_family": "aerodrome",
+      "protocol_version": "not_applicable",
+      "quote_asset": "USDC",
+      "quote_token_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "source": "https://api.dexscreener.com/latest/dex/tokens/0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "source_updated_at": "unknown",
+      "thin_pool": false,
+      "venue": "aerodrome",
+      "venue_label_source": "factory",
+      "venue_verified": true
+    },
+    {
+      "dex": "uniswap",
+      "factory": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+      "factory_verified": true,
+      "fetched_at": "2026-11-30T15:36:09Z",
+      "identifier_kind": "address_42",
+      "indicative_price_usd": 356.61,
+      "liquidity_usd": 25492.94,
+      "pool_address": "0x97F35d1E92795327614BE000cd18cba1Be2c1931",
+      "pool_id": null,
+      "pool_identity": {
+        "chain": "base",
+        "identifier_kind": "address_42",
+        "pool_address": "0x97f35d1e92795327614be000cd18cba1be2c1931",
+        "pool_id": null,
+        "pool_manager": null,
+        "protocol": null
+      },
+      "pool_key": "base:pool:0x97f35d1e92795327614be000cd18cba1be2c1931",
+      "pool_verified_onchain": false,
+      "protocol_family": "uniswap",
+      "protocol_version": "v3",
+      "quote_asset": "USDC",
+      "quote_token_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "source": "https://api.dexscreener.com/latest/dex/tokens/0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "source_updated_at": "unknown",
+      "thin_pool": false,
+      "venue": "uniswap",
+      "venue_label_source": "factory",
+      "venue_verified": true
+    }
+  ],
+  "proposal": {
+    "cash_weight": 1.0,
+    "expiry_days": 7,
+    "horizon_days": 7,
+    "reason": "holding_all_simulated_cash_watch",
+    "simulation_notional": 10000.0,
+    "weights": {}
+  },
+  "reference": {
+    "age_seconds": 2214,
+    "nav_price": 356.89724824,
+    "nav_price_updated_at": "2026-11-30T14:59:15Z",
+    "registry_pause_status": "active",
+    "session_status": "active",
+    "session_status_basis": "nav_age_0.6h_within_24h_heartbeat",
+    "source": "https://api.coinbase.com/v1/tokenized-stocks"
+  },
+  "schema_version": "base-proto-schema v0.3.3",
+  "snapshot_id": "snap-abd6ecfe599035c0",
+  "underlying_proxy": {
+    "dex": "xyz",
+    "funding_interval": "1h",
+    "funding_raw": -2.987e-06,
+    "funding_unit": "fraction/1h",
+    "instrument": "xyz:AAPL",
+    "label": "UNDERLYING EQUITY PERP PROXY",
+    "markPx": 355.26,
+    "observed_at": "2026-11-30T15:36:09Z",
+    "oi_change_24h": null,
+    "oi_change_24h_basis": "insufficient_history_no_baseline",
+    "oi_notional_usd_derived": 138020055.38100004,
+    "oi_unit": "base_asset_units",
+    "open_interest_raw": 388504.3500000001,
+    "oraclePx": 355.33,
+    "source": "https://api.hyperliquid.xyz/info dex=xyz"
+  },
+  "universe_version": "2026-11-24-census-v1"
+}

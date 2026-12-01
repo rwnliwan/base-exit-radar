@@ -38,7 +38,7 @@ on-chain quote is not a firm quote, and the brief says so.
 | Gate | **29/29 PASS** (`python3 gate.py`, re-run 1 Dec 2026, see `out/gate_results.json`) |
 | Firm quotes | **0 of 5 vendors tested** (KyberSwap, Odos, Uniswap, 0x, 1inch) |
 | WATCH tokens (30 Nov, 10) | AAPLc, AMZNc, ANTc, GOOGLc, METAc, MSFTc, MSTRc, NVDAc, SNDKc, SPCXc |
-| Simulated exit evidence | NVDAc median $132.82, AAPLc median $349.565 (live run 23 Nov, on-chain simulation, not firm) |
+| Simulated exit evidence | NVDAc median $150.225, AAPLc median $355.98 (live run 30 Nov, on-chain simulation, not firm) |
 | Kill-switch checkpoint | 30 Nov 2026 (5 criteria; see `docs/killswitch-checklist-2026-11-24.md`) |
 | Kill-switch outcome (30 Nov) | Criterion 1: 5/5 days (415/415 each day, verifier 24/24). Firm quotes: 0 of 5 vendors. Decision: daily-brief-only locked; FIRM path continues as a bonus to 12 Dec. |
 
@@ -155,10 +155,12 @@ decisions are correct.)
   poolIds (canonical path; gate `s1c_v4_canonical_identity` 46/46) and
   verifies them on-chain via StateView, but verification currently fails
   (`http_400`), so V4 pools are rejected as `v4_onchain_unverified`.
-  Counted V4 = 0 in every manifest 26–30 Nov. ~11 NVDAc pools in the
-  evidence (including ~$130k liquidity) are V4. A documented limitation,
-  not a bug. (Corrected 1 Dec 2026: the earlier text said V4 was rejected
-  as `invalid_address` — that reason is stale.)
+  Counted V4 = 0 in every manifest 26–30 Nov. 10 NVDAc pools in the
+  30 Nov manifest are V4 (rejected as `v4_onchain_unverified`, including
+  ~$130k liquidity). A documented limitation, not a bug. (Corrected
+  1 Dec 2026: the earlier text said V4 was rejected as `invalid_address` —
+  that reason is stale; the count was ~11, corrected to 10 from the
+  30 Nov manifest.)
 - **Thresholds are experimental, not calibrated.** Passing technical tests
   is not evidence of predictive quality or profit.
 - **No execution, no wallet, no private key.** The Sepolia hash registry is
@@ -182,12 +184,19 @@ decisions are correct.)
   ABSTAIN 406 / WATCH 9; 30 Nov: 415/415, ABSTAIN 405 / WATCH 10; verifier
   24/24 each day). 30 Nov kill-switch checkpoint: daily-brief-only locked;
   FIRM path continues as a bonus to 12 Dec.
-- **1 Dec 2026** — Independent audit (Instinct) 6.3/10 as a read-only
+- **1 Dec 2026** — Audit (Instinct) 6.3/10 as a read-only
   research prototype; chief cross-check verified the findings
   (`instinct-audit-crosscheck-2026-12-01.md`). Fixes applied: daily
-  manifests 28–30 Nov published, honest stale marker on the site, V4
-  wording corrected, proxy gate test fixed, LICENSE copyright corrected to
-  Septian Panjaya. Re-audit (Instinct, 1 Dec, after the fixes): 7.3/10.
+  manifests 28–30 Nov published, freshness label on the site (amber stale
+  warning when the brief is ≥2 days old), V4 wording corrected, proxy gate
+  test fixed, LICENSE copyright corrected to Septian Panjaya. Re-audit
+  (Instinct, 1 Dec, after the fixes): 7.3/10.
+- **1 Dec 2026 (follow-up)** — Second Instinct audit, 6 findings: score
+  removed from the site (circular in judges' eyes), "independent" label
+  dropped from the cross-check, exit-evidence table refreshed to the
+  30 Nov run (NVDAc $150.225, AAPLc $355.98), per-token snapshots for the
+  30 Nov manifest committed (415 files), V4 count corrected to 10
+  (30 Nov manifest).
 - **28 Nov 2026** — Submission path chosen: daily brief + read-only
   prototype. Project named **Exit Radar Brief**. Submission site live
   (redesign v2, OG tags, polish).

@@ -1,0 +1,169 @@
+{
+  "alert": null,
+  "assessment": {
+    "confidence_basis": "pools=0 venues=0 fresh_pools=0 nav_age=unknown session=unknown exit_quote=missing proxy=absent",
+    "coverage_recomputed": {
+      "canonical_venues": [],
+      "fallback_pool_count": 0,
+      "has_factory_data": false,
+      "protocol_version_counts": {
+        "not_applicable": 0,
+        "v3": 0,
+        "v4": 0
+      },
+      "recomputed_pool_count": 0,
+      "recomputed_venue_count": 0,
+      "stored_pool_count": 0,
+      "stored_venue_count": 0,
+      "thin_pool_count": 0,
+      "thin_pool_liquidity_usd": 0,
+      "v4_pool_count": 0,
+      "verified_venue_count": 0,
+      "verified_venues": []
+    },
+    "freshness": {
+      "eval_at": "2026-11-30T16:25:41Z",
+      "eval_context": "live",
+      "nav": {
+        "status": "timestamp_unknown"
+      },
+      "pool": {
+        "fresh_count": 0,
+        "max_age_min": 60,
+        "price_timestamp_unknown": false,
+        "stale_count": 0,
+        "thin_excluded_from_median_count": 0,
+        "unknown_timestamp_count": 0
+      },
+      "quote": {
+        "reason_codes": [
+          "exit_quote_missing"
+        ],
+        "status": "missing"
+      }
+    },
+    "layer_a": {
+      "median_price_usd": null,
+      "nav_gap_pct_labeled": null,
+      "note": "only_0_fresh_independent_pool(s)_0_fresh_venue(s)_below_min_2_pools_2_venues_no_deviation_computed",
+      "per_venue_deviation_pct": {},
+      "thin_pool_excluded_from_median": 0
+    },
+    "layer_b": {
+      "exit_quote": null,
+      "note": "no_sell_quote_available",
+      "quote_validation": {
+        "details": {
+          "note": "no_exit_quote_present"
+        },
+        "reason_codes": [
+          "exit_quote_missing"
+        ],
+        "status": "missing"
+      },
+      "status": "indicative_only/exit_quality_unverified"
+    },
+    "layer_c": {
+      "note": "underlying_proxy_not_found_in_hyperliquid_response",
+      "proxy": null
+    },
+    "reason_codes": [
+      "insufficient_cross_venue_coverage",
+      "exit_quote_missing",
+      "no_exit_quote_adapter",
+      "proxy_missing",
+      "reference_invalid",
+      "nav_timestamp_unknown"
+    ],
+    "snapshot_identity": {
+      "matches": true,
+      "recomputed_id": "snap-cce995c4d947677c",
+      "stored_id": "snap-cce995c4d947677c"
+    },
+    "status": "unknown"
+  },
+  "asset": {
+    "chain": "base",
+    "decimals": 8,
+    "symbol": "YETIc",
+    "token_address": "0xb200000000000000000000613C15F118DF2b189B"
+  },
+  "config_hash": "2a0c7e14e1f5435a",
+  "coverage": {
+    "fallback_pool_count": 0,
+    "independent_pool_count": 0,
+    "independent_venue_count": 0,
+    "missing_fields": [
+      "nav_price",
+      "nav_price_updated_at",
+      "underlying_proxy:unknown"
+    ],
+    "protocol_version_counts": {
+      "not_applicable": 0,
+      "v3": 0,
+      "v4": 0
+    },
+    "rejected_observations": [
+      {
+        "field": "nav_price",
+        "reason": "nonpositive_or_missing"
+      }
+    ],
+    "thin_pool_count": 0,
+    "thin_pool_liquidity_usd": 0,
+    "v4_onchain_verified_count": 0,
+    "v4_pool_count": 0,
+    "verified_pool_count": 0,
+    "verified_venue_count": 0
+  },
+  "decision": "ABSTAIN",
+  "decision_reasons": [
+    "insufficient_cross_venue_coverage",
+    "reference_invalid"
+  ],
+  "exit_quote": null,
+  "explanation": "Decision ABSTAIN under base-proto-policy v0.3.3 for YETIc (chain base, contract 0xb200000000000000000000613C15F118DF2b189B). Reason codes: insufficient_cross_venue_coverage, reference_invalid. Reference NAV: unknown (not confirmed). DEX median: not computed (only_0_fresh_independent_pool(s)_0_fresh_venue(s)_below_min_2_pools_2_venues_no_deviation_computed). Exit evidence: indicative_only/exit_quality_unverified (sell quote from Aero Metaquoter V3, read-only eth_call; liquidity/TVL is not used as exit evidence). Oracle registry: multiplier 1.0, paused False (read-only getOracleParams; paused = oracle feed frozen, not a transfer pause). Underlying proxy: unknown (not found). Paper record: all simulated cash (cash_weight 1.0), no buy proposed. Holding cash is a valid outcome.",
+  "fetched_at": "2026-11-30T16:25:41Z",
+  "market_session": {
+    "basis": "nyse_calendar_2026-11-30_regular_session",
+    "calendar": "regular_session",
+    "evaluated_at": "2026-11-30T16:25:41Z",
+    "status": "open",
+    "strata": "active"
+  },
+  "methodology_version": "base-proto-method v0.3.3",
+  "multiplier": {
+    "observed_at": null,
+    "source": "https://api.coinbase.com/v1/tokenized-stocks",
+    "value": 1.0
+  },
+  "oracle": {
+    "fetched_at": "2026-11-30T16:25:41Z",
+    "multiplier": 1.0,
+    "paused": false,
+    "source": "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD"
+  },
+  "policy_version": "base-proto-policy v0.3.3",
+  "pools": [],
+  "proposal": {
+    "cash_weight": 1.0,
+    "expiry_days": 7,
+    "horizon_days": 7,
+    "reason": "holding_all_simulated_cash_abstain",
+    "simulation_notional": 10000.0,
+    "weights": {}
+  },
+  "reference": {
+    "age_seconds": null,
+    "nav_price": null,
+    "nav_price_updated_at": null,
+    "registry_pause_status": "active",
+    "session_status": "unknown",
+    "session_status_basis": "not_determined",
+    "source": "https://api.coinbase.com/v1/tokenized-stocks"
+  },
+  "schema_version": "base-proto-schema v0.3.3",
+  "snapshot_id": "snap-cce995c4d947677c",
+  "underlying_proxy": null,
+  "universe_version": "2026-11-24-census-v1"
+}
