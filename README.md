@@ -156,11 +156,14 @@ decisions are correct.)
   verifies them on-chain via StateView, but verification currently fails
   (`http_400`), so V4 pools are rejected as `v4_onchain_unverified`.
   Counted V4 = 0 in every manifest 26–30 Nov. 10 NVDAc pools in the
-  30 Nov manifest are V4 (rejected as `v4_onchain_unverified`, including
-  ~$130k liquidity). A documented limitation, not a bug. (Corrected
+  30 Nov manifest are V4 (rejected as `v4_onchain_unverified`).
+  Material V4 NVDAc/USDC liquidity was ~$92k in the 22 Nov evidence
+  (2 pools). A documented limitation, not a bug. (Corrected
   1 Dec 2026: the earlier text said V4 was rejected as `invalid_address` —
   that reason is stale; the count was ~11, corrected to 10 from the
-  30 Nov manifest.)
+  30 Nov manifest; the ~$130k liquidity figure was wrong — that pool
+  is BLUECHIP/NVDAc with NVDAc as the quote token, not a NVDAc/USDC
+  observation — corrected to ~$92k.)
 - **Thresholds are experimental, not calibrated.** Passing technical tests
   is not evidence of predictive quality or profit.
 - **No execution, no wallet, no private key.** The Sepolia hash registry is
@@ -184,19 +187,24 @@ decisions are correct.)
   ABSTAIN 406 / WATCH 9; 30 Nov: 415/415, ABSTAIN 405 / WATCH 10; verifier
   24/24 each day). 30 Nov kill-switch checkpoint: daily-brief-only locked;
   FIRM path continues as a bonus to 12 Dec.
-- **1 Dec 2026** — Audit (Instinct) 6.3/10 as a read-only
+- **1 Dec 2026** — Audit (Instinct) as a read-only
   research prototype; chief cross-check verified the findings
   (`instinct-audit-crosscheck-2026-12-01.md`). Fixes applied: daily
   manifests 28–30 Nov published, freshness label on the site (amber stale
   warning when the brief is ≥2 days old), V4 wording corrected, proxy gate
   test fixed, LICENSE copyright corrected to Septian Panjaya. Re-audit
-  (Instinct, 1 Dec, after the fixes): 7.3/10.
+  (Instinct, 1 Dec, after the fixes).
 - **1 Dec 2026 (follow-up)** — Second Instinct audit, 6 findings: score
   removed from the site (circular in judges' eyes), "independent" label
   dropped from the cross-check, exit-evidence table refreshed to the
   30 Nov run (NVDAc $150.225, AAPLc $355.98), per-token snapshots for the
   30 Nov manifest committed (415 files), V4 count corrected to 10
   (30 Nov manifest).
+- **1 Dec 2026 (round 3)** — Third Instinct audit: clean for submission,
+  no must-fix. Remaining minors fixed: audit scores removed from this
+  changelog; V4 liquidity corrected ~$130k → ~$92k (22 Nov evidence,
+  2 pools). Stale-warning ≥2 days and the midnight cron are verified
+  tomorrow (1 Dec manifest push-check 2 Dec 08:49).
 - **28 Nov 2026** — Submission path chosen: daily brief + read-only
   prototype. Project named **Exit Radar Brief**. Submission site live
   (redesign v2, OG tags, polish).
