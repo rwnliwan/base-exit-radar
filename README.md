@@ -187,7 +187,7 @@ decisions are correct.)
   (`instinct-audit-crosscheck-2026-12-01.md`). Fixes applied: daily
   manifests 28–30 Nov published, honest stale marker on the site, V4
   wording corrected, proxy gate test fixed, LICENSE copyright corrected to
-  Septian Panjaya.
+  Septian Panjaya. Re-audit (Instinct, 1 Dec, after the fixes): 7.3/10.
 - **28 Nov 2026** — Submission path chosen: daily brief + read-only
   prototype. Project named **Exit Radar Brief**. Submission site live
   (redesign v2, OG tags, polish).
