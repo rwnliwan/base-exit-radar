@@ -1,7 +1,7 @@
 # Checklist Kill-Switch "Base Jalan" — Checkpoint 30 Nov 2026
 
 **Untuk:** Muse (implementasi) · **Dari:** Instinct, atas ACC Septian (24 Nov 2026, 02:01 WITA)
-**Konteks:** prototipe v0.3.3 · gate proposal MATI · `decide()` menahan di WATCH bila bukti simulasi · `PAPER_PROPOSAL` hanya bila quote FIRM · deadline 5 Des · Scope 1 (data Base) belum mulai.
+**Konteks:** prototipe v0.3.3 · gate proposal MATI · `decide()` menahan di WATCH bila bukti simulasi · `PAPER_PROPOSAL` hanya bila quote FIRM · deadline 12 Des (dikoreksi 1 Des; sebelumnya 5 Des) · Scope 1 (data Base) belum mulai.
 
 ---
 

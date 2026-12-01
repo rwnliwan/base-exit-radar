@@ -4,6 +4,8 @@
 > Dari: Chief (via Septian)
 > Sifat: minta review + vonis, bukan perintah kerja. Belum ada keputusan "gas".
 > Tidak ada token/secret/kunci di dokumen ini.
+>
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
 
 ## 1. Pertanyaan yang kami minta dijawab
 

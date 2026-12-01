@@ -22,9 +22,8 @@ diperbarui. Bukti firm tetap 0/8 (0x 422 legal restriction, 1inch
 swap 400); Uniswap Trading API di-skip (ACC 24 Nov). `decide()` TIDAK
 berubah (source-sha 9fbaae01... cocok); `PAPER_PROPOSALS_ENABLED`
 TETAP False. Deadline submit: halaman resmi Base menyebut 12 Des
-2026 (submit), sementara rencana ini menarget 5 Des — Instinct sedang
-memverifikasi; rencana TIDAK diubah sampai ada kabar (target 5 Des
-lebih awal = aman).
+2026 (submit) — diverifikasi 1 Des 2026: 12 Des 23:59 UTC = 13 Des
+07:59 WITA. Target internal 5 Des sudah usang (submit sudah 28 Nov).
 
 ## CURRENT_STATUS (23 Nov 00:15 WITA — v0.3.3, BELUM ACC)
 

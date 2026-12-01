@@ -2,6 +2,8 @@ BRIEF REVIEW — Rencana Eksekusi Scope 1, Base Stocks Maxxing ("Exit Radar")
 Status: RENCANA, belum ACC. Build ditahan sampai review selesai.
 Dokumen lengkap: base-exit-radar/docs/scope1-rencana-eksekusi-2026-11-24.md (524 baris, commit 2ce2f36, branch main).
 
+KOREKSI 1 Des 2026: deadline resmi per base.org adalah 12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA), bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
+
 KONTEKS (sudah ACC, jangan dibuka lagi):
 - Paket: (a) research-to-portfolio + (a1') reframe: proposal = artefak terpisah RESEARCH_DRAFT/ILLUSTRATIVE di luar decide(), gate tetap OFF, PAPER_PROPOSAL hanya untuk quote FIRM + Sepolia + fallback (a2).
 - Kill-switch 5 kriteria (checkpoint 30 Nov): (1) data Base asli masuk otomatis min 5 hari berturut-turut, tiap record ada timestamp + sumber; (2) min 1 jalur quote FIRM, dicek silang ke sumber independen (selisih <=1%), min 10 sampel; (3) brief harian otomatis min 3 hari, reproducible dari data sama; (4) hash Sepolia terbukti (ada tx, bisa diverifikasi ulang dari brief); (5) gate tetap OFF, decide() tidak diubah, tes membuktikan simulasi tidak pernah menghasilkan PAPER_PROPOSAL. Poin 1/2 gagal = kill-switch jalan.

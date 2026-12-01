@@ -1,5 +1,6 @@
 # Perbandingan detail: (a) research-to-portfolio vs (b) agent-managed rebalancing
 
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
 Ditulis chief, 24 Nov 2026 ~01:xx WITA. Diminta Septian 23 Nov 22:38
 ("Iya perbandingan detail a vs b dlu"). Semua klaim faktual dicek ke
 sumber saat menulis: `DESIGN.md`, `README.md`, `config.py`,

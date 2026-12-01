@@ -94,6 +94,7 @@ Dari `form-fields-2026-11-23.md` + laporan Septian 24 Nov 20:05 WITA:
   dalam post X).
 - **Deadline:** 5 Des 23:59 UTC = **6 Des 07:59 WITA** (working deadline;
   form tertulis berakhir 5 Des 23:59 EST = 6 Des 12:59 WITA).
+- **KOREKSI 1 Des 2026:** deadline resmi **12 Des 23:59 UTC = 13 Des 07:59 WITA**.
 
 ## 7. Malam ini — tidak ada yang perlu dari Septian
 

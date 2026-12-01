@@ -69,6 +69,7 @@ review 27 Nov 21:20 (`submit-prep/review-brief-2026-11-28.md`).
 
 - Kill-switch 30 Nov; submit 4–5 Des (Septian sendiri); deadline
   5 Des 23:59 UTC = **6 Des 07:59 WITA**.
+- **KOREKSI 1 Des 2026:** deadline resmi **12 Des 23:59 UTC = 13 Des 07:59 WITA**.
 - Repo publik: https://github.com/rwnliwan/base-exit-radar
   (commit terakhir `38236c5`, 25 Nov).
 

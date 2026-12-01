@@ -1,5 +1,7 @@
 # Rencana Eksekusi Scope 1 — Base Stocks Maxxing (Exit Radar)
 
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
+
 **Status: RENCANA v1.1 — revisi atas review Instinct. Belum ACC. Build DITAHAN sampai ACC review atas v1.1.**
 **Ditulis v1.0:** 24 Nov 2026 ~02:2x WITA, koordinator build.
 **Direvisi v1.1:** 24 Nov 2026 08:18 WITA, reviser (atas ACC Septian 24 Nov 08:13 WITA).

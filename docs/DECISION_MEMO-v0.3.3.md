@@ -1,5 +1,6 @@
 # Decision memo — Prototipe kecil Base Stocks Maxxing
 
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
 Tanggal: 23 November 2026 (WITA). Status: **gate 19/19 (18 lama + 1 baru
 quoter_f1_f2_m1_m3)**, adapter quoter v0.3.3 selesai (minor M1-M3 re-audit
 v7) dan terverifikasi chief (live run kedua token, layer B

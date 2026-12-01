@@ -1,5 +1,6 @@
 # Keputusan yang menahan jadwal Base — fitur agen + elemen onchain
 
+> **KOREKSI 1 Des 2026:** deadline resmi per base.org adalah **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)**, bukan 5 Des. Angka 5 Des di bawah adalah yang diyakini saat dokumen ini ditulis — dibiarkan sebagai riwayat.
 Ditulis chief, 23 Nov 2026 ~22:40 WITA. Tujuannya satu: supaya keputusan ini
 bisa diambil SEKARANG, bukan menunggu 28 Nov, agar jendela kerja bisa maju
 dari jadwal rencana ketat (submit 4–5 Des, deadline 5 Des 23:59 UTC).
