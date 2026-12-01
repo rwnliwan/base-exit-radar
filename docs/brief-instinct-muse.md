@@ -156,7 +156,7 @@ Ini urutan checkpoint, bukan persetujuan komitmen waktu atau instruksi memulai s
 - Target review alur end-to-end: sebelum 28 November 2026. Bila fondasi belum jalan, bawa keputusan STOP, bukan menambah fitur untuk menutupi gap.
 - Kill-switch tetap 30 November 2026. Bila integrasi Base belum berjalan secara jujur dan dapat diverifikasi, berhenti. Jangan menunggu tanggal ini untuk mengangkat blocker fondasi.
 - Hanya setelah gate + ACC: pertimbangkan tester/QA 1-3 Desember dan target submission 4 Desember sebagai buffer.
-- Deadline resmi yang diperiksa ulang: Sabtu, 5 Desember 2026 23:59 UTC = Minggu, 6 Desember 2026 07:59 WITA. Form harus diterima; post/demo saja belum lengkap.
+- Deadline resmi yang diperiksa ulang: Jumat, 12 Desember 2026 23:59 UTC = Sabtu, 13 Desember 2026 07:59 WITA (dikoreksi 1 Des 2026 dari base.org; sebelumnya tertulis 5 Des mengikuti teks kondisi form). Form harus diterima; post/demo saja belum lengkap.
 
 Jangan mengasumsikan bobot traction 50/25/25 sebagai rules resmi. Jangan memakai transaksi internal sebagai pengguna/traction. Pertanyaan rubrik dan nilai paper-portfolio/testnet tetap terbuka untuk keputusan prize-hunting; tidak diselesaikan oleh gate teknis ini.
 

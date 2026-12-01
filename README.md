@@ -23,19 +23,24 @@ The differentiator is the exit question. Most agents build a basket; this one
 asks whether you can sell, and at what price you can prove. A simulated
 on-chain quote is not a firm quote, and the brief says so.
 
-## Current status (verified 28 Nov 2026)
+## Current status (verified 1 Dec 2026)
 
 | Item | Value |
 |---|---|
 | Symbols covered | 415 (Coinbase tokenized-stock universe) |
 | Daily run | 26 Nov: 415/415 snapshots, verifier 24/24 PASS |
 | Daily run | 27 Nov: 415/415 snapshots, verifier 24/24 PASS |
-| Decisions (26 + 27 Nov, identical) | ABSTAIN 405 / WATCH 10 / PAPER_PROPOSAL 0 |
-| Gate | **29/29 PASS** (`python3 gate.py`, re-run 28 Nov 13:48 WITA) |
+| Daily run | 28 Nov: 415/415 snapshots, verifier 24/24 PASS |
+| Daily run | 29 Nov: 415/415 snapshots, verifier 24/24 PASS |
+| Daily run | 30 Nov: 415/415 snapshots, verifier 24/24 PASS |
+| Decisions (26, 27, 30 Nov) | ABSTAIN 405 / WATCH 10 / PAPER_PROPOSAL 0 |
+| Decisions (28, 29 Nov) | ABSTAIN 406 / WATCH 9 / PAPER_PROPOSAL 0 |
+| Gate | **29/29 PASS** (`python3 gate.py`, re-run 1 Dec 2026, see `out/gate_results.json`) |
 | Firm quotes | **0 of 5 vendors tested** (KyberSwap, Odos, Uniswap, 0x, 1inch) |
-| WATCH tokens (10) | AAPLc, AMZNc, ANTc, GOOGLc, METAc, MSFTc, MSTRc, NVDAc, SNDKc, SPCXc |
+| WATCH tokens (30 Nov, 10) | AAPLc, AMZNc, ANTc, GOOGLc, METAc, MSFTc, MSTRc, NVDAc, SNDKc, SPCXc |
 | Simulated exit evidence | NVDAc median $132.82, AAPLc median $349.565 (live run 23 Nov, on-chain simulation, not firm) |
 | Kill-switch checkpoint | 30 Nov 2026 (5 criteria; see `docs/killswitch-checklist-2026-11-24.md`) |
+| Kill-switch outcome (30 Nov) | Criterion 1: 5/5 days (415/415 each day, verifier 24/24). Firm quotes: 0 of 5 vendors. Decision: daily-brief-only locked; FIRM path continues as a bonus to 12 Dec. |
 
 25 Nov was a partial run (326/415 snapshots, all ABSTAIN) and is not counted
 as a full day. The counted streak is 26–30 Nov; the checkpoint is 30 Nov.
@@ -47,9 +52,11 @@ two WATCH tokens with simulated exit evidence (NVDAc, AAPLc) are held at
 WATCH, not proposed, because a simulation is not a firm quote. This is a
 deliberate honesty constraint, not a bug.
 
-**Why 405 ABSTAIN:** 398 tokens lack both sufficient cross-venue coverage
+**Why 405 ABSTAIN (26, 27, 30 Nov):** 398 tokens lack both sufficient cross-venue coverage
 and a valid reference price, 4 lack a valid reference only, 3 lack coverage
-only. The agent abstains rather than guessing.
+only. On 28–29 Nov the count was 406 (28 Nov: 399 both + 4 coverage-only + 3
+reference-only; 29 Nov: 398 both + 4 coverage-only + 4 reference-only).
+The agent abstains rather than guessing.
 
 ## What was built during the Quest (and what was not)
 
@@ -105,6 +112,15 @@ results, which are committed as evidence):
 Per-token snapshots/decisions/paper records are **not** committed — they are
 local run artifacts. The daily manifest is the committed, verifiable record.
 
+What the verifier checks (24 checks per day, `verify_daily_runs.py`):
+manifest structure and integrity — schema, hashes, run times, session
+window, per-token presence. It does **not** recompute decisions, medians, or
+prices from raw inputs: full recomputation needs the per-token snapshots,
+which are local-only and not committed. (Scope narrowed 1 Dec 2026 after the
+Instinct audit: a tampered manifest with all 415 decisions replaced still
+passed 24/24 — the verifier proves the record is intact, not that the
+decisions are correct.)
+
 ## File structure
 
 | Path | Role |
@@ -135,10 +151,14 @@ local run artifacts. The daily manifest is the committed, verifiable record.
   signed executable commitment. The brief labels it as such.
 - **Only 2 tokens have simulated exit evidence** (NVDAc, AAPLc). The other
   405 abstain. The brief does not pretend otherwise.
-- **Uniswap V4 pools are not in coverage** — a V4 pairAddress is a 32-byte
-  poolId, not a contract address, so it is rejected as `invalid_address`.
-  ~11 NVDAc pools in the evidence (including ~$130k liquidity) are V4.
-  A documented limitation, not a bug.
+- **Uniswap V4 pools are not counted in coverage** — the code classifies V4
+  poolIds (canonical path; gate `s1c_v4_canonical_identity` 46/46) and
+  verifies them on-chain via StateView, but verification currently fails
+  (`http_400`), so V4 pools are rejected as `v4_onchain_unverified`.
+  Counted V4 = 0 in every manifest 26–30 Nov. ~11 NVDAc pools in the
+  evidence (including ~$130k liquidity) are V4. A documented limitation,
+  not a bug. (Corrected 1 Dec 2026: the earlier text said V4 was rejected
+  as `invalid_address` — that reason is stale.)
 - **Thresholds are experimental, not calibrated.** Passing technical tests
   is not evidence of predictive quality or profit.
 - **No execution, no wallet, no private key.** The Sepolia hash registry is
@@ -158,6 +178,16 @@ local run artifacts. The daily manifest is the committed, verifiable record.
   committed the same day. Gate 27/27.
 - **25–27 Nov 2026** — Daily brief runs begin (25 Nov partial; 26–27 Nov
   full, 415/415, 24/24 verify PASS). Gate re-run 29/29.
+- **28–30 Nov 2026** — Daily brief runs continue (28–29 Nov: 415/415,
+  ABSTAIN 406 / WATCH 9; 30 Nov: 415/415, ABSTAIN 405 / WATCH 10; verifier
+  24/24 each day). 30 Nov kill-switch checkpoint: daily-brief-only locked;
+  FIRM path continues as a bonus to 12 Dec.
+- **1 Dec 2026** — Independent audit (Instinct) 6.3/10 as a read-only
+  research prototype; chief cross-check verified the findings
+  (`instinct-audit-crosscheck-2026-12-01.md`). Fixes applied: daily
+  manifests 28–30 Nov published, honest stale marker on the site, V4
+  wording corrected, proxy gate test fixed, LICENSE copyright corrected to
+  Septian Panjaya.
 - **28 Nov 2026** — Submission path chosen: daily brief + read-only
   prototype. Project named **Exit Radar Brief**. Submission site live
   (redesign v2, OG tags, polish).

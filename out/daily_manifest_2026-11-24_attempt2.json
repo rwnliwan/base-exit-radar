@@ -1,0 +1,160 @@
+{
+  "attempt": 2,
+  "coinbase_error": null,
+  "coinbase_shared": true,
+  "config_hash": "2a0c7e14e1f5435a",
+  "dry_run": true,
+  "failures": [],
+  "git_commit": "a8cf34fb61085a67f70fe0c2ffb76714a7d737f1",
+  "input_hashes": {
+    "evidence_files": {
+      "universe_evidence": "902c9884101a42a87c8cc694574367ae56471ca5957bf77c8adcd13a59d33f66",
+      "universe_manifest": "10822a74f931110bffa0a3a841e3237529ce3763abc7213157797dc159f18b44",
+      "venue_census": "92420787b9f4b0f6c2ffb2c6b8dee43953669930124ef661ff1acb82bb602670"
+    },
+    "universe_evidence": "902c9884101a42a87c8cc694574367ae56471ca5957bf77c8adcd13a59d33f66",
+    "universe_manifest": "10822a74f931110bffa0a3a841e3237529ce3763abc7213157797dc159f18b44",
+    "venue_census": "92420787b9f4b0f6c2ffb2c6b8dee43953669930124ef661ff1acb82bb602670"
+  },
+  "input_mode": "automated",
+  "manifest_schema_version": "1",
+  "manual_input": false,
+  "max_attempts": 3,
+  "methodology_version": "base-proto-method v0.3.3",
+  "policy_version": "base-proto-policy v0.3.3",
+  "retry_delay_sec": 1800,
+  "run_date_wita": "2026-11-24",
+  "run_finished_at": "2026-11-24T03:23:53Z",
+  "run_finished_at_wita": "2026-11-24T11:23:53+08:00",
+  "run_id": "daily-20261124-112341-a2-fc6a55b0",
+  "run_market_session": {
+    "basis": "nyse_calendar_2026-11-23_outside_session_hours",
+    "calendar": "outside_session_hours",
+    "evaluated_at": "2026-11-24T03:23:41Z",
+    "status": "closed",
+    "strata": "off_hours"
+  },
+  "run_started_at": "2026-11-24T03:23:41Z",
+  "run_started_at_wita": "2026-11-24T11:23:41+08:00",
+  "scheduler": {
+    "command": "cd ~/workspace/base-exit-radar && bash run_daily.sh",
+    "cron_line": "0 23 * * *",
+    "log_excerpt": "[YUMc] decision=ABSTAIN reasons=insufficient_cross_venue_coverage,reference_invalid\n[YUMc] median=None nav_gap=None\n[YUMc] files: {'snapshot': '/home/hatch/workspace/base-exit-radar/out/snapshot_YUMc_snap-5ebb8b0f52e7ad40.json', 'decision': '/home/hatch/workspace/base-exit-radar/out/decision_YUMc_snap-5ebb8b0f52e7ad40.json', 'alert': '/home/hatch/workspace/base-exit-radar/out/alert_alert-fbb6ba63c6c6951d.json', 'paper_record': '/home/hatch/workspace/base-exit-radar/out/paper_record_YUMc_snap-5ebb8b0f52e7ad40.json'}\n[ZBRAc] alert alert-e6304586266a0d85 emitted (live, local file only).\n[ZBRAc] decision=ABSTAIN reasons=insufficient_cross_venue_coverage,reference_invalid\n[ZBRAc] median=None nav_gap=None\n[ZBRAc] files: {'snapshot': '/home/hatch/workspace/base-exit-radar/out/snapshot_ZBRAc_snap-24c9c79b446c79cf.json', 'decision': '/home/hatch/workspace/base-exit-radar/out/decision_ZBRAc_snap-24c9c79b446c79cf.json', 'alert': '/home/hatch/workspace/base-exit-radar/out/alert_alert-e6304586266a0d85.json', 'paper_record': '/home/hatch/workspace/base-exit-radar/out/paper_record_ZBRAc_snap-24c9c79b446c79cf.json'}\n[ZMc] alert alert-5b9308adf16a33b0 emitted (live, local file only).\n[ZMc] decision=ABSTAIN reasons=insufficient_cross_venue_coverage,reference_invalid\n[ZMc] median=None nav_gap=None\n[ZMc] files: {'snapshot': '/home/hatch/workspace/base-exit-radar/out/snapshot_ZMc_snap-7146e91c939d7e77.json', 'decision': '/home/hatch/workspace/base-exit-radar/out/decision_ZMc_snap-7146e91c939d7e77.json', 'alert': '/home/hatch/workspace/base-exit-radar/out/alert_alert-5b9308adf16a33b0.json', 'paper_record': '/home/hatch/workspace/base-exit-radar/out/paper_record_ZMc_snap-7146e91c939d7e77.json'}\n[ZSc] alert alert-39a12191325f083a emitted (live, local file only).\n[ZSc] decision=ABSTAIN reasons=insufficient_cross_venue_coverage,reference_invalid\n[ZSc] median=None nav_gap=None\n[ZSc] files: {'snapshot': '/home/hatch/workspace/base-exit-radar/out/snapshot_ZSc_snap-2575a68ba6850a13.json', 'decision': '/home/hatch/workspace/base-exit-radar/out/decision_ZSc_snap-2575a68ba6850a13.json', 'alert': '/home/hatch/workspace/base-exit-radar/out/alert_alert-39a12191325f083a.json', 'paper_record': '/home/hatch/workspace/base-exit-radar/out/paper_record_ZSc_snap-2575a68ba6850a13.json'}\nDone. Output di /home/hatch/workspace/base-exit-radar/out (lokal saja).\nRun manifest: 415 sukses, 0 gagal: none\nDaily manifest (S1-D): /home/hatch/workspace/base-exit-radar/out/daily_manifest_2026-11-24_attempt1.json\nDaily manifest: run_id=daily-20261124-095617-a1-d78af7d9 attempt=1 usable=True complete=357/415\n=== S1-D daily run SELESAI (attempt 1): manifest usable untuk 2026-11-24 ===",
+    "timezone": "Asia/Makassar"
+  },
+  "schema_version": "base-proto-schema v0.3.3",
+  "successes": [
+    "AAPLc"
+  ],
+  "summary": {
+    "attempted": 1,
+    "complete_snapshots": 0,
+    "complete_symbols": [],
+    "error": 0,
+    "ok": 1,
+    "usable": false
+  },
+  "symbols_attempted": [
+    "AAPLc"
+  ],
+  "tokens": {
+    "AAPLc": {
+      "complete": false,
+      "coverage": {
+        "fallback_pool_count": 0,
+        "independent_pool_count": 0,
+        "independent_venue_count": 0,
+        "missing_fields": [
+          "underlying_proxy:xyz:AAPL"
+        ],
+        "protocol_version_counts": {
+          "not_applicable": 0,
+          "v3": 0,
+          "v4": 0
+        },
+        "rejected_observations": [],
+        "thin_pool_count": 0,
+        "thin_pool_liquidity_usd": 0,
+        "v4_onchain_verified_count": 0,
+        "v4_pool_count": 0,
+        "verified_pool_count": 0,
+        "verified_venue_count": 0
+      },
+      "decision": "ABSTAIN",
+      "decision_reasons": [
+        "insufficient_cross_venue_coverage"
+      ],
+      "error": null,
+      "fetched_at": "2026-11-24T03:23:53Z",
+      "files": {
+        "alert": "/home/hatch/workspace/base-exit-radar/out/alert_alert-2b90dc46e55600e0.json",
+        "decision": "/home/hatch/workspace/base-exit-radar/out/decision_AAPLc_snap-3c660608b42382bf.json",
+        "paper_record": "/home/hatch/workspace/base-exit-radar/out/paper_record_AAPLc_snap-3c660608b42382bf.json",
+        "snapshot": "/home/hatch/workspace/base-exit-radar/out/snapshot_AAPLc_snap-3c660608b42382bf.json"
+      },
+      "market_session": {
+        "basis": "nyse_calendar_2026-11-23_outside_session_hours",
+        "calendar": "outside_session_hours",
+        "evaluated_at": "2026-11-24T03:23:53Z",
+        "status": "closed",
+        "strata": "off_hours"
+      },
+      "snapshot_id": "snap-3c660608b42382bf",
+      "source": {
+        "block": "eth_blockNumber",
+        "coinbase": "https://api.coinbase.com/v1/tokenized-stocks",
+        "dexscreener": "https://api.dexscreener.com/latest/dex/tokens/0xb200000000000000000000C2e324d24d7eEcd1fb",
+        "hyperliquid": "https://api.hyperliquid.xyz/info dex=xyz",
+        "oracle_registry": "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD"
+      },
+      "sources": {
+        "block": {
+          "error": null,
+          "source": "eth_blockNumber",
+          "status": "ok"
+        },
+        "coinbase": {
+          "error": null,
+          "source": "https://api.coinbase.com/v1/tokenized-stocks",
+          "status": "ok"
+        },
+        "dexscreener": {
+          "error": "fetch_error:IncompleteRead",
+          "source": "https://api.dexscreener.com/latest/dex/tokens/0xb200000000000000000000C2e324d24d7eEcd1fb",
+          "status": "error"
+        },
+        "geckoterminal": {
+          "error": null,
+          "source": null,
+          "status": "ok"
+        },
+        "hyperliquid": {
+          "error": "fetch_error:IncompleteRead",
+          "source": "https://api.hyperliquid.xyz/info dex=xyz",
+          "status": "error"
+        },
+        "oracle_registry": {
+          "error": null,
+          "source": "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD",
+          "status": "ok"
+        },
+        "pool_factory": {
+          "error": null,
+          "source": null,
+          "status": "ok"
+        },
+        "quoter": {
+          "error": null,
+          "source": null,
+          "status": "ok"
+        }
+      },
+      "status": "ok",
+      "symbol": "AAPLc"
+    }
+  },
+  "trigger": "dry_run",
+  "universe_total_tokens": 415,
+  "universe_version": "2026-11-24-census-v1",
+  "universe_version_manifest": "2026-11-24-census-v1"
+}

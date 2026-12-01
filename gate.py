@@ -3701,8 +3701,17 @@ def test_s1d_option_a_keepalive():
     checks.append(("opener_has_keepalive_https_handler",
                    any(issubclass(t, _adapter._KeepAliveHTTPSHandler)
                        for t in handler_types)))
+    # ProxyHandler is only retained by build_opener when a proxy is
+    # configured (CPython 3.12: ProxyHandler.__init__ builds per-scheme
+    # *_open methods only for schemes in getproxies(), and
+    # OpenerDirector.add_handler drops a handler with no *_open method
+    # — verified: an explicitly passed ProxyHandler is dropped too when
+    # getproxies() is empty). With no proxy env there is nothing to
+    # honour and direct connection is correct, so require ProxyHandler
+    # only when proxies exist (Instinct audit 1 Dec 2026, fix 1 Dec).
+    _proxies = urllib.request.getproxies()
     checks.append(("opener_keeps_proxy_handler",
-                   any(issubclass(t, urllib.request.ProxyHandler)
+                   (not _proxies) or any(issubclass(t, urllib.request.ProxyHandler)
                        for t in handler_types)))
 
     failed = [c for c, ok in checks if not ok]

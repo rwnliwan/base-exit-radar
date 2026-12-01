@@ -209,13 +209,13 @@
       "test": "s1c_v4_canonical_identity"
     }
   ],
-  "run_at": "2026-11-28T07:42:14Z",
+  "run_at": "2026-12-01T02:03:42Z",
   "schema_version": "base-proto-schema v0.3.3",
   "source_identity": {
     "adapter.py": "918f1119c0d10dc23866daa465792765cf60d860a9e340a1901e24eb0bb80a31",
     "capture_evidence.py": "601386c52863e21c3102d2875a3be14b9011c357c337a971cbbbb833daff5853",
     "config.py": "cbda38b83b23849f7fbdf9615da4fed6d7f91d3a7a7f8b2e4ba63ec8c56e60bc",
-    "gate.py": "34c662fbe1642d805cf4f0d1d072491879c59a6fea4b81040b59d10cc21e3f71",
+    "gate.py": "381b94ff50587bd18e11eb8b4eca5786ca88bdf3e1c1a45ff3d6132b3310d75f",
     "pipeline.py": "f02fbb0e2e5793f0b09f0061799fbf103149643c0488ee892e75e771133fc709",
     "run.py": "9c6e6df2adb94c30fd7692a510b0a2a7f004108aa83b7799a09dad6af8f245d9"
   },

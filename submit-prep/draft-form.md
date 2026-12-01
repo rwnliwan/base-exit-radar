@@ -9,9 +9,10 @@
 > bagiannya; bila ada field tambahan, isi dari bagian yang relevan.
 >
 > Tenggat: form tertulis "Ends December 5, 2026, 11:59pm EST".
-> Working deadline yang dipakai rencana: **5 Des 2026 23:59 UTC
-> (= 6 Des 07:59 WITA)** — lebih awal, jadi aman. Kill-switch
-> operasional: **30 Nov 2026**.
+> Deadline resmi (diverifikasi 1 Des 2026 dari base.org): **12 Des 2026
+> 23:59 UTC (= 13 Des 07:59 WITA)** — teks kondisi di form sudah tidak
+> sesuai; yang berlaku deadline resmi. Kill-switch operasional:
+> **30 Nov 2026**.
 
 ---
 

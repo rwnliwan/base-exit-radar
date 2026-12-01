@@ -4,6 +4,7 @@ Form: "Stocks Maxxing | Application Form"
 URL: https://docs.google.com/forms/d/1zotYvkeAtDjR2MKk3qNxyNIAfJ_IPQtzTtjNhOAF8js/viewform
 Method: read-only browser inspection. No field filled, nothing submitted.
 Deadline (from conditions field): Ends December 5, 2026, 11:59pm EST (= 6 Dec 12:59 WITA).
+KOREKSI 1 Des 2026: deadline resmi per base.org adalah 12 Dec 2026 23:59 UTC (= 13 Des 07:59 WITA); teks kondisi form di atas sudah tidak sesuai.
 Note: form has a "Berikutnya" (Next) button — at least one more page exists. Page 2 fields UNKNOWN (cannot be reached without filling page-1 required fields).
 
 ## Page 2 — TERKONFIRMASI Septian 28 Nov 2026 ~14:00 WITA

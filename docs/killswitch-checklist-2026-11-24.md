@@ -31,7 +31,7 @@
 - Jangan mengeluarkan proposal dari dalam state machine atas bukti simulasi, dalam bentuk apa pun.
 - Artefak proposal wajib berlabel `RESEARCH_DRAFT` / `ILLUSTRATIVE`. **Tanpa kolom exit atau PnL** yang bisa terbaca sebagai hasil nyata.
 - Hash registry hanya di Base Sepolia. Tidak ada tx mainnet.
-- Deadline tetap **5 Des**; checkpoint kill-switch **30 Nov**.
+- Deadline resmi **12 Des 2026 23:59 UTC (= 13 Des 07:59 WITA)** (dikoreksi 1 Des 2026; sebelumnya tertulis 5 Des mengikuti teks kondisi form); checkpoint kill-switch **30 Nov**.
 
 ---
 
