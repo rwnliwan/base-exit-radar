@@ -161,7 +161,7 @@ decisions are correct.)
   (2 pools). A documented limitation, not a bug. (Corrected
   1 Dec 2026: the earlier text said V4 was rejected as `invalid_address` —
   that reason is stale; the count was ~11, corrected to 10 from the
-  30 Nov manifest; the ~$130k liquidity figure was wrong — that pool
+  30 Nov manifest; the V4 liquidity figure was wrong — that pool
   is BLUECHIP/NVDAc with NVDAc as the quote token, not a NVDAc/USDC
   observation — corrected to ~$92k.)
 - **Thresholds are experimental, not calibrated.** Passing technical tests
@@ -175,11 +175,11 @@ decisions are correct.)
 ## History (condensed)
 
 - **22 Nov 2026** — Live run v0.3.3: NVDAc → WATCH (median $132.82),
-  AAPLc → WATCH (median $349.565). Quoter v0.3.2 (re-audit v7, 9.5/10,
+  AAPLc → WATCH (median $349.565). Quoter v0.3.2 (re-audit v7,
   no new must-fix). RPC replay byte-exact (18/18 transcripts).
 - **23 Nov 2026** — Repo split out from radar-tokenized-stocks. v0.3.3
   fixes M1–M3 (TickMath constant, probe must succeed, factory stored).
-- **24 Nov 2026** — Re-audit Instinct, 8.5/10, 2 must-fix, both fixed and
+- **24 Nov 2026** — Re-audit Instinct, 2 must-fix, both fixed and
   committed the same day. Gate 27/27.
 - **25–27 Nov 2026** — Daily brief runs begin (25 Nov partial; 26–27 Nov
   full, 415/415, 24/24 verify PASS). Gate re-run 29/29.
@@ -202,7 +202,7 @@ decisions are correct.)
   (30 Nov manifest).
 - **1 Dec 2026 (round 3)** — Third Instinct audit: clean for submission,
   no must-fix. Remaining minors fixed: audit scores removed from this
-  changelog; V4 liquidity corrected ~$130k → ~$92k (22 Nov evidence,
+  changelog; V4 liquidity corrected to ~$92k (22 Nov evidence,
   2 pools). Stale-warning ≥2 days and the midnight cron are verified
   tomorrow (1 Dec manifest push-check 2 Dec 08:49).
 - **28 Nov 2026** — Submission path chosen: daily brief + read-only
